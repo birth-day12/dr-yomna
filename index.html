@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Happy Birthday, Dr. Yomna</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <canvas id="particle-canvas"></canvas>
+        <canvas id="fireworks-canvas"></canvas>
+        <div class="custom-cursor"></div>
+        <div class="custom-cursor-dot"></div>
+        <div class="music-player">
+            <div class="track-info">
+                <div class="visualizer">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+            <div class="player-controls">
+                <button id="play-pause-btn" aria-label="Play/Pause Music">
+                    <i class="fas fa-play"></i>
+                </button>
+                <div class="volume-container">
+                    <i class="fas fa-volume-up"></i>
+                    <input
+                        type="range"
+                        id="volume-slider"
+                        min="0"
+                        max="1"
+                        step="0.1"
+                        value="0.5"
+                    >
+                </div>
+            </div>
+            <audio
+                id="bg-music"
+                src="./music.mp3"
+                autoplay
+                loop
+            ></audio>
+        </div>
+        <div class="scroll-progress"></div>
+        <section class="hero" id="hero">
+            <div class="hero-content">
+                <span class="hero-eyebrow">A Celebration Of</span>
+                <h1 class="hero-title">
+                    Happy Birthday,
+                    <br>
+                    Dr. Yomna 🎂
+                </h1>
+                <p class="hero-birthday-meta" id="birthday-meta">21 / 12 / 2005 · Turning 21</p>
+                <div class="typewriter-container">
+                    <span id="typewriter-text"></span>
+                    <span class="cursor">|</span>
+                </div>
+                <a href="#journey" class="btn btn-primary" id="start-story-btn">
+                    See The Story
+                    <i class="fas fa-arrow-down"></i>
+                </a>
+            </div>
+            <div class="scroll-down-indicator">
+                <p>Scroll to Explore</p>
+                <i class="fas fa-chevron-down"></i>
+            </div>
+        </section>
+        <section class="story-section" id="journey">
+            <h2 class="section-title">The Journey of Excellence</h2>
+            <div class="title-divider"></div>
+            <div class="timeline">
+                <div class="timeline-line"></div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">Dream</span>
+                        <h3>Aspiring for Greatness</h3>
+                        <p>Every great achievement starts with a dream and the determination to make it real.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">Dedication</span>
+                        <h3>Years of Hard Work</h3>
+                        <p>Success is never an accident. It is built through patience, learning, and persistence.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">Achievement</span>
+                        <h3>Becoming Dr. Yomna</h3>
+                        <p>A proud milestone that reflects years of determination and commitment.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">Future</span>
+                        <h3>Many More Successes Ahead</h3>
+                        <p>Today is another step in an inspiring journey filled with endless opportunities.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="pride-reasons-section" id="reasons">
+            <h2 class="section-title">Why We Admire You</h2>
+            <div class="title-divider"></div>
+            <div class="glass-grid">
+                <div class="glass-card">
+                    <div class="card-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <h3>Your Achievements</h3>
+                    <p>Becoming "Dr. Yomna" wasn't luck — it was years of hard work, and everyone around you is proud of what you've built.</p>
+                </div>
+                <div class="glass-card">
+                    <div class="card-icon">
+                        <i class="fas fa-hands-helping"></i>
+                    </div>
+                    <h3>Your Kindness</h3>
+                    <p>The way you look after everyone around you — patients, friends, and colleagues — without ever asking for credit.</p>
+                </div>
+                <div class="glass-card">
+                    <div class="card-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Your Support</h3>
+                    <p>You've always been generous with thoughtful advice, encouragement, and a helping hand whenever needed.</p>
+                </div>
+                <div class="glass-card">
+                    <div class="card-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3>Your Dedication</h3>
+                    <p>Your discipline and drive throughout your studies and career continue to inspire everyone who knows you.</p>
+                </div>
+                <div class="glass-card">
+                    <div class="card-icon">
+                        <i class="fas fa-laugh-beam"></i>
+                    </div>
+                    <h3>Your Personality</h3>
+                    <p>Warm, thoughtful, and genuine — you bring clarity and positive energy to every room.</p>
+                </div>
+                <div class="glass-card">
+                    <div class="card-icon">
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h3>Just Being You</h3>
+                    <p>Having someone of your character and professionalism in our circle is something we truly appreciate.</p>
+                </div>
+            </div>
+        </section>
+        <section class="letter-section" id="letter">
+            <div class="letter-container">
+                <div class="letter-paper">
+                    <i class="fas fa-quote-left letter-quote-mark"></i>
+                    <div class="letter-content" id="scroll-letter-target">
+                        <p class="typed-letter-body"></p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="surprise-section" id="surprise">
+            <div class="surprise-wrapper">
+                <button class="btn btn-surprise" id="surprise-btn">
+                    Open Your Birthday Surprise
+                    <i class="fas fa-gift"></i>
+                </button>
+                <div class="luxury-card-container" id="reveal-box">
+                    <div class="luxury-card">
+                        <div class="surprise-frame">
+                            <div class="sparkle-halo"></div>
+                            <div class="photo-wrapper">
+                                <img src="images/yomna.jpeg" alt="Dr. Yomna" class="surprise-photo">
+                            </div>
+                        </div>
+                        <div class="card-message-holder">
+                            <div class="gold-accent-line line-top"></div>
+                            <h2 class="reveal-title">Happy Birthday, Dr. Yomna</h2>
+                            <p class="reveal-message">Wishing you happiness, success, and endless beautiful moments.</p>
+                            <div class="gold-accent-line line-bottom"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="final-section" id="final">
+            <div class="final-content">
+                <h2 class="final-main-text">Happy Birthday, Dr. Yomna</h2>
+                <p class="final-sub-text">Wishing you a year full of health, success, and milestones you can be proud of.</p>
+            </div>
+        </section>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+        <script src="script.js"></script>
+    </body>
+</html>
